@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+coverage/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+refactor.js
+fix-cache.js
+add-validations.js
+audit.txt
+errors.txt
+compile_errors.txt
+validation_audit.log
